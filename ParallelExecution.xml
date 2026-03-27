@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="DataProvider.namesDDT"/>
+      <class name="DataProvider.DataProviderAndDDT"/>
+      <class name="Basic.TestNgMainMethod"/>
+      <class name="DataProvider.DataProviderAndDot"/>
+      <class name="Basic.HybridClass"/>     
+      <class name="Basic.afterMethod"/>
+      <class name="BaeClass.TestCase1"/>
+      <class name="DataProvider.DifferenData"/>
+      <class name="DataProvider.evenPrime"/>
+      <class name="Basic.annotation"/>
+      <class name="Basic.CreatingDependency"/>
+      <class name="DataProvider.RealTimeProperties"/>
+      <class name="Basic.TestCase1"/>
+      <class name="DataProvider.ReadFromExcel"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
